@@ -1,7 +1,6 @@
-# Maximilian Lückert
+# Maximilian Josef Lückert
+deutscher, 32 Jahre, manche sagen ich bin in meinen Formulierungen der höflichste Mensch den sie je gesehen haben, 
 
-Ich baue Auftritt und Telefon für Gastgeber: Hotels, Pensionen und Gasthäuser
-im ländlichen Thüringen. Eine Person, keine Agentur.
 
 ## Woran ich arbeite
 
@@ -13,8 +12,14 @@ Ich arbeite daran, jeden verpassten Anruf von jedem Unternehmen in Deutschland d
 Langfristig möchte ich ML Global Solutions zu einer führenden AI-Agentur aufbauen und Lukian als starke Lösung für verpasste Anrufe bei Unternehmen mit Terminvereinbarung für Kunden arbeiten. 
 
 ## Vorher
-
-Gründer des Timmendorfer Kinderladens und der Deutschen Verbraucher Initiative.
+Liebfrauengymnasium
+professioneller Eishockey-Torwart in der Kindheit
+Vater: seit 14 Jahren an MS erkrankt, PG5, nur im E-Rollstuhl mobil, geistig fit, Handelsvertreter, hat Millionen mit dem verkauf von Babymode besonders Mützen, ist zu jedem Modegeschäft gefahren und hat seine Marken präentiert und verkauft, dann von Vera Klöhn, Unternehmerin aus Stuhr betrogen und eiskalt abgezockt. Später noch durch ihren Mann Notar Klöhn bis in die Insolvenz getrieben privat sowie Kids Fashion GmbH, 
+Mutter: geborene Huber, Tochter der legendären Kochs: Toni Huber vom Tonihof in Bayern, führt aktuell den Timmedorfer Kinderladen in der Strandallee 83 als Person, 
+Ausbildung Einzelhandelskaufmann in einem Laden für Fahrräder (Bike and Outdoor Company in Oldenburg(Oldb))
+2. Ausbildung generalistische Pflegefachkraft beim Freistaat Sachsen, damit ich das gesammelte Wissen und die unterlagen für AI-Lösungen o.ä. nutzen kann, und damit meine Eltern nicht ins Pflegeheim müssen. 
+Sprachgewandtes Verkaufstalent gepaart mit der Höflichkeit eines alten Gentlemans.
+Gründer des Timmendorfer Kinderladens und der DVI- Deutschen Verbraucher Initiative.
 Programmieren habe ich mir für den ersten Sprachassistenten selbst beigebracht
 und so lange getestet, bis er lief. Danach Studium über eine Fernschule. Pflichtlehrgang des EU-AI-Acts absolviert.Ansonsten: Angestrebter Abschluss Stand Dezember 2026: Business Analyst
 Aktueller Stand: AI Business Engineer 5/11
